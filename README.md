@@ -1,5 +1,3 @@
-# Ahmed-Gaber
-
 <!-- ============================================================
   GitHub Profile README: djttcote1
   Search for "TODO" to find what you need to fill in:
