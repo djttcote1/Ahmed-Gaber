@@ -7,10 +7,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f3a5f&height=180&section=header&text=Jacklien%20Kamal&fontSize=44&fontColor=e6edf3&fontAlignY=42&desc=Frontend%20%26%20React%20Native%20Developer&descSize=17&descColor=8b9eb7&descAlignY=64" alt="Jacklien Kamal, Frontend and React Native Developer" width="100%" />
-
-<br/>
-
 <img src="https://img.shields.io/badge/Experience-1%2B%20years-1f3a5f?style=flat-square" alt="Experience: 1+ years" />
 <img src="https://komarev.com/ghpvc/?username=djttcote1&label=Profile%20views&color=1f3a5f&style=flat-square" alt="Profile views" />
 
